@@ -23,3 +23,4 @@ Use this map to avoid reading everything.
 
 ## Repository setup
 - `docs/setup/branch-protection-settings.md`
+
