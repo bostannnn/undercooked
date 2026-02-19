@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "theme": "mexican",
+    "inherits": "core"
+  },
+  "semantic": {
+    "color": {
+      "bg-canvas": "#fff7ed",
+      "bg-surface": "#fffdf9",
+      "bg-elevated": "#ffffff",
+      "text-primary": "#2a1d14",
+      "text-secondary": "#6b5242",
+      "text-inverse": "#fffdf9",
+      "border-muted": "#e6d0bc",
+      "accent-primary": "#cf4520",
+      "accent-secondary": "#007a5e",
+      "focus-ring": "#1861d8"
+    },
+    "typography": {
+      "font-display": "\"DM Serif Display\", \"Times New Roman\", serif",
+      "font-body": "\"Public Sans\", \"Segoe UI\", sans-serif"
+    },
+    "shape": {
+      "radius-card": "16px",
+      "radius-pill": "999px"
+    }
+  }
+}

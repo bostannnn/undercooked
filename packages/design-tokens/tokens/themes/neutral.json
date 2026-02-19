@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "theme": "neutral",
+    "inherits": "core"
+  },
+  "semantic": {
+    "color": {
+      "bg-canvas": "#f8f5ee",
+      "bg-surface": "#fffdf8",
+      "bg-elevated": "#ffffff",
+      "text-primary": "#1e1b16",
+      "text-secondary": "#575147",
+      "text-inverse": "#fffdf8",
+      "border-muted": "#d9d1c4",
+      "accent-primary": "#b24a2f",
+      "accent-secondary": "#2f6f62",
+      "focus-ring": "#1554c0"
+    },
+    "typography": {
+      "font-display": "\"Fraunces\", \"Iowan Old Style\", serif",
+      "font-body": "\"Atkinson Hyperlegible\", \"Segoe UI\", sans-serif"
+    },
+    "shape": {
+      "radius-card": "14px",
+      "radius-pill": "999px"
+    }
+  }
+}

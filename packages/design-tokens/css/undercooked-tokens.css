@@ -1,0 +1,108 @@
+:root,
+[data-theme="neutral"] {
+  --color-bg-canvas: #f8f5ee;
+  --color-bg-surface: #fffdf8;
+  --color-bg-elevated: #ffffff;
+  --color-text-primary: #1e1b16;
+  --color-text-secondary: #575147;
+  --color-text-inverse: #fffdf8;
+  --color-border-muted: #d9d1c4;
+  --color-accent-primary: #b24a2f;
+  --color-accent-secondary: #2f6f62;
+  --color-focus-ring: #1554c0;
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", sans-serif;
+  --radius-card: 14px;
+  --radius-pill: 999px;
+}
+
+[data-theme="italian"] {
+  --color-bg-canvas: #fcf7f0;
+  --color-bg-surface: #fffdf9;
+  --color-bg-elevated: #ffffff;
+  --color-text-primary: #231a14;
+  --color-text-secondary: #5c4a3b;
+  --color-text-inverse: #fffdf9;
+  --color-border-muted: #decebc;
+  --color-accent-primary: #c13f2b;
+  --color-accent-secondary: #2f7a47;
+  --color-focus-ring: #165ec9;
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+  --radius-card: 12px;
+}
+
+[data-theme="japanese"] {
+  --color-bg-canvas: #f5f4f1;
+  --color-bg-surface: #fbfaf7;
+  --color-bg-elevated: #ffffff;
+  --color-text-primary: #1d1e20;
+  --color-text-secondary: #4f555a;
+  --color-text-inverse: #fbfaf7;
+  --color-border-muted: #cfd4d8;
+  --color-accent-primary: #b3272d;
+  --color-accent-secondary: #2a5d63;
+  --color-focus-ring: #005bbb;
+  --font-display: "Zen Old Mincho", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", sans-serif;
+  --radius-card: 10px;
+}
+
+[data-theme="mexican"] {
+  --color-bg-canvas: #fff7ed;
+  --color-bg-surface: #fffdf9;
+  --color-bg-elevated: #ffffff;
+  --color-text-primary: #2a1d14;
+  --color-text-secondary: #6b5242;
+  --color-text-inverse: #fffdf9;
+  --color-border-muted: #e6d0bc;
+  --color-accent-primary: #cf4520;
+  --color-accent-secondary: #007a5e;
+  --color-focus-ring: #1861d8;
+  --font-display: "DM Serif Display", "Times New Roman", serif;
+  --font-body: "Public Sans", "Segoe UI", sans-serif;
+  --radius-card: 16px;
+}
+
+[data-theme="indian"] {
+  --color-bg-canvas: #fff8f2;
+  --color-bg-surface: #fffdfb;
+  --color-bg-elevated: #ffffff;
+  --color-text-primary: #2a1a16;
+  --color-text-secondary: #684a43;
+  --color-text-inverse: #fffdfb;
+  --color-border-muted: #e4ccc4;
+  --color-accent-primary: #d5542a;
+  --color-accent-secondary: #6b8f3b;
+  --color-focus-ring: #1f63d2;
+  --font-display: "Literata", "Times New Roman", serif;
+  --font-body: "Noto Sans", "Segoe UI", sans-serif;
+  --radius-card: 14px;
+}
+
+:root {
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+  --text-2xl: 36px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.16);
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasis: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

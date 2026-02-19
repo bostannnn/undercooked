@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "theme": "indian",
+    "inherits": "core"
+  },
+  "semantic": {
+    "color": {
+      "bg-canvas": "#fff8f2",
+      "bg-surface": "#fffdfb",
+      "bg-elevated": "#ffffff",
+      "text-primary": "#2a1a16",
+      "text-secondary": "#684a43",
+      "text-inverse": "#fffdfb",
+      "border-muted": "#e4ccc4",
+      "accent-primary": "#d5542a",
+      "accent-secondary": "#6b8f3b",
+      "focus-ring": "#1f63d2"
+    },
+    "typography": {
+      "font-display": "\"Literata\", \"Times New Roman\", serif",
+      "font-body": "\"Noto Sans\", \"Segoe UI\", sans-serif"
+    },
+    "shape": {
+      "radius-card": "14px",
+      "radius-pill": "999px"
+    }
+  }
+}

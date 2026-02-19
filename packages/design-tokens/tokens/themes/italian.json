@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "theme": "italian",
+    "inherits": "core"
+  },
+  "semantic": {
+    "color": {
+      "bg-canvas": "#fcf7f0",
+      "bg-surface": "#fffdf9",
+      "bg-elevated": "#ffffff",
+      "text-primary": "#231a14",
+      "text-secondary": "#5c4a3b",
+      "text-inverse": "#fffdf9",
+      "border-muted": "#decebc",
+      "accent-primary": "#c13f2b",
+      "accent-secondary": "#2f7a47",
+      "focus-ring": "#165ec9"
+    },
+    "typography": {
+      "font-display": "\"Cormorant Garamond\", \"Times New Roman\", serif",
+      "font-body": "\"Source Sans 3\", \"Segoe UI\", sans-serif"
+    },
+    "shape": {
+      "radius-card": "12px",
+      "radius-pill": "999px"
+    }
+  }
+}

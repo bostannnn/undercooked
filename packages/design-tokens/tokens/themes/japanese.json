@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "theme": "japanese",
+    "inherits": "core"
+  },
+  "semantic": {
+    "color": {
+      "bg-canvas": "#f5f4f1",
+      "bg-surface": "#fbfaf7",
+      "bg-elevated": "#ffffff",
+      "text-primary": "#1d1e20",
+      "text-secondary": "#4f555a",
+      "text-inverse": "#fbfaf7",
+      "border-muted": "#cfd4d8",
+      "accent-primary": "#b3272d",
+      "accent-secondary": "#2a5d63",
+      "focus-ring": "#005bbb"
+    },
+    "typography": {
+      "font-display": "\"Zen Old Mincho\", \"Yu Mincho\", serif",
+      "font-body": "\"Noto Sans JP\", \"Hiragino Sans\", sans-serif"
+    },
+    "shape": {
+      "radius-card": "10px",
+      "radius-pill": "999px"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Replace @bostannnn with the exact GitHub username/team you want as approver.
+
+* @bostannnn
+
+# Governance and planning docs
+/docs/rules/ @bostannnn
+/docs/specs/ @bostannnn
+/docs/status/phase-gates.md @bostannnn
+/docs/status/current-phase.json @bostannnn
+/docs/EXECUTION-PLAN.md @bostannnn
+/docs/START-HERE.md @bostannnn
+/docs/AGENT-RUNBOOK.md @bostannnn
+
+# Contracts and token source-of-truth
+/packages/contracts/ @bostannnn
+/packages/design-tokens/ @bostannnn
